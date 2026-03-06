@@ -9,7 +9,7 @@
     "lint": "cd packages/data-mutation && next lint"
   },
   "dependencies": {
-    "next": "14.1.4",
+    "next": "14.2.35",
     "react": "^18",
     "react-dom": "^18",
     "idb": "^7.1.1"
